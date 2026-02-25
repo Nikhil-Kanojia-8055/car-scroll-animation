@@ -1,0 +1,64 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Hero section */
+#hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Headline */
+#headline {
+  font-size: 3rem;
+  letter-spacing: 1rem;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* Stats */
+#stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.stat {
+  text-align: center;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.stat .number {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.stat .desc {
+  font-size: 1rem;
+  color: #aaa;
+}
+
+/* Car image */
+#hero-image {
+  position: absolute;
+  bottom: 40px;
+  width: 400px;
+  transition: transform 0.1s linear;
+}
+
+/* Extra scroll space */
+#scroll-space {
+  height: 120vh;
+  background: #222;
+}
